@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Youtube UI Clone</title>
+</head>
+
+<body>
+
+    <!-- ===================== TOP NAVBAR ===================== -->
+    <div class="menuBar">
+        <div class="logo">
+            <button class="icon-btn" id="menuBtn" aria-label="Open menu">
+                <i class="material-icons">menu</i>
+            </button>
+
+            <!-- YouTube logo (top left) -->
+            <a href="" class="youtube-logo" aria-label="YouTube Home">
+                <img
+                    src="./assets/YouTube_full-color_icon_(2017).svg.webp"
+                 alt="YouTube"
+                    class="logo-light"
+                >
+                <img
+                    src="./assets/YouTube_full-color_icon_(2017).svg.webp"
+                    alt="YouTube"
+                    class="logo-dark"
+                >
+            </a>
+        </div>
+
+        <div class="search">
+            <form action="">
+                <input type="text" placeholder="Search">
+                <button type="submit" aria-label="Search">
+                    <i class="material-icons">search</i>
+                </button>
+            </form>
+        </div>
+
+        <div class="icons">
+            <i class="material-icons hide-mobile">videocam</i>
+            <i class="material-icons hide-mobile">apps</i>
+            <i class="material-icons">notifications</i>
+
+            <!-- Dark mode toggle button -->
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+                <i class="material-icons" id="themeIcon">dark_mode</i>
+            </button>
+
+            <i class="material-icons">account_circle</i>
+        </div>
+    </div>
+
+    <!-- ===================== MAIN BODY ===================== -->
+    <div class="mainBody">
+
+        <!-- Sidebar -->
+        <div class="categories" id="sidebar">
+            <div class="categoriesSection">
+                <span class="category active-span">
+                    <i class="material-icons active">home</i>
+                    <span>Home</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">local_fire_department</i>
+                    <span>Trending</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">subscriptions</i>
+                    <span>Subscriptions</span>
+                </span>
+            </div>
+
+            <hr>
+
+            <div class="categoriesSection">
+                <span class="category">
+                    <i class="material-icons">video_library</i>
+                    <span>Library</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">restore</i>
+                    <span>History</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">ondemand_video</i>
+                    <span>Your videos</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">watch_later</i>
+                    <span>Watch Later</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">thumb_up</i>
+                    <span>Liked videos</span>
+                </span>
+            </div>
+
+            <hr>
+
+            <div class="categoriesSection">
+                <h4>Subscriptions</h4>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>CodeAdemy</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>FreeCodeCamp</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>Drake</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>Idols SA</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>MacG</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>Dev Tips</span>
+                </span>
+                <span class="category">
+                    <i class="material-icons">account_circle</i>
+                    <span>UFC</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- Videos section -->
+        <div class="videos">
+            <h1>Recommended</h1>
+
+            <div class="videosGrid">
+
+                <!-- Video card 1 -->
+                <div class="video">
+                    <a href="https://youtu.be/T3v0ghdxoBw" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="./assets/MacGCIcon.jpg" alt="Video thumbnail">
+                            <span class="duration">10:24</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="./assets/MacGCIcon.jpg" alt="Channel avatar">
+                            <div class="title">
+                                <h3>Drake vs Jay-Z | Diddy's Leaked Tape | Emtee’s Divorce | The Running Club | Unathi Nkayi’s Ben 10?</h3>
+                                <a href="https://youtu.be/T3v0ghdxoBw">MacG</a>
+                                <span>1K views · 2 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 2 -->
+                <div class="video">
+                    <a href="https://youtu.be/T3v0ghdxoBw" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">8:15</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="./assets/codeacademy.png" alt="Channel avatar">
+                            <div class="title">
+                                <h3>Learn HTML in 30 minutes</h3>
+                                <a href="YOUR_CHANNEL_LINK_2">Code Academy</a>
+                                <span>5K views · 1 week ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 3 -->
+                <div class="video">
+                    <a href="https://youtu.be/GSbj9v88-ak" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="./assets/knockout.jpg" alt="Video thumbnail">
+                            <span class="duration">15:42</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="./assets/UFCsvg.jpg" alt="Channel avatar">
+                            <div class="title">
+                                <h3>All Pereira Knockouts!</h3>
+                                <a href="https://youtu.be/GSbj9v88-ak">UFC</a>
+                                <span>12K views · 3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 4 -->
+                <div class="video">
+                    <a href="YOUR_VIDEO_LINK_4" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">22:08</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="https://images.unsplash.com/photo-1520816761512-09d14f676877?auto=format&fit=crop&w=751&q=80" alt="Channel avatar">
+                            <div class="title">
+                                <h3>JavaScript for beginners</h3>
+                                <a href="YOUR_CHANNEL_LINK_4">JS Master</a>
+                                <span>20K views · 5 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 5 -->
+                <div class="video">
+                    <a href="YOUR_VIDEO_LINK_5" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1461749680684-dccba630e2f6?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">6:33</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="https://images.unsplash.com/photo-1520816761512-09d14f676877?auto=format&fit=crop&w=751&q=80" alt="Channel avatar">
+                            <div class="title">
+                                <h3>Build your first website</h3>
+                                <a href="YOUR_CHANNEL_LINK_5">Web Dev SA</a>
+                                <span>3K views · 1 day ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 6 -->
+                <div class="video">
+                    <a href="YOUR_VIDEO_LINK_6" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">18:50</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="https://images.unsplash.com/photo-1520816761512-09d14f676877?auto=format&fit=crop&w=751&q=80" alt="Channel avatar">
+                            <div class="title">
+                                <h3>React crash course 2024</h3>
+                                <a href="YOUR_CHANNEL_LINK_6">React Hub</a>
+                                <span>45K views · 2 weeks ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 7 -->
+                <div class="video">
+                    <a href="YOUR_VIDEO_LINK_7" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">12:01</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="https://images.unsplash.com/photo-1520816761512-09d14f676877?auto=format&fit=crop&w=751&q=80" alt="Channel avatar">
+                            <div class="title">
+                                <h3>Git & GitHub tutorial</h3>
+                                <a href="YOUR_CHANNEL_LINK_7">Git Guru</a>
+                                <span>8K views · 4 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video card 8 -->
+                <div class="video">
+                    <a href="YOUR_VIDEO_LINK_8" class="thumbnail-link" target="_blank">
+                        <div class="thumbnail">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=750&q=80" alt="Video thumbnail">
+                            <span class="duration">9:47</span>
+                        </div>
+                    </a>
+                    <div class="details">
+                        <div class="author">
+                            <img src="https://images.unsplash.com/photo-1520816761512-09d14f676877?auto=format&fit=crop&w=751&q=80" alt="Channel avatar">
+                            <div class="title">
+                                <h3>Deploy to Netlify in 5 minutes</h3>
+                                <a href="YOUR_CHANNEL_LINK_8">Deploy Fast</a>
+                                <span>2K views · 6 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Submission link) -->
+            <footer class="submission-links">
+                <p>Loom video: <a href="https://www.loom.com/share/6c0ea3d630314ad7a53f4207af1dba2b">Loom link here</a></p>
+                <p>Live site: <a href="dulcet-donut-67377e.netlify.app"> Netlify link here</a></p>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- Dark overlay for mobile sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
